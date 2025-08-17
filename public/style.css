@@ -1,0 +1,81 @@
+:root{
+  --card-w: 360px;
+  --accent: #3897f0;
+  --muted: #999;
+  --bg: #fafafa;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  display:grid;
+  place-items:center;
+  padding:24px;
+  color:#111;
+}
+
+.container{width:100%;max-width:900px;display:flex;justify-content:center;align-items:center}
+
+.card{
+  width:var(--card-w);
+  background:#fff;
+  border:1px solid #e6e6e6;
+  padding:28px;
+  border-radius:12px;
+  box-shadow:0 8px 30px rgba(20,20,20,0.06);
+}
+
+.logo{
+  font-family: "Billabong", system-ui, sans-serif;
+  font-size:42px;
+  margin:0 0 18px;
+  text-align:center;
+  letter-spacing:0.2px;
+}
+
+input{
+  width:100%;
+  padding:12px 12px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  font-size:15px;
+  outline:none;
+  margin-bottom:12px;
+}
+
+.password-row{
+  display:flex;
+  gap:8px;
+}
+
+.password-row input{flex:1;margin-bottom:0}
+#togglePwd{
+  padding:0 10px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  background:#fff;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.submit-btn{
+  width:100%;
+  margin-top:14px;
+  padding:12px;
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+#message{margin-top:12px;font-size:14px;color:var(--muted)}
+
+.note{margin-top:14px;text-align:center;color:#777;font-size:12px}
+
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
