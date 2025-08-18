@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Instagram Pro — Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card" aria-labelledby="title">
+      <h1 id="title" class="logo">Instagram Pro</h1>
+
+      <form id="loginForm" autocomplete="off" novalidate>
+        <label class="visually-hidden" for="username">Nom d'utilisateur ou email</label>
+        <input id="username" name="username" type="text" placeholder="Nom d'utilisateur ou email" required minlength="2" maxlength="100" />
+
+        <label class="visually-hidden" for="password">Mot de passe</label>
+        <div class="password-row">
+          <input id="password" name="password" type="password" placeholder="Mot de passe" required minlength="3" maxlength="200" />
+          <button type="button" id="togglePwd" aria-label="Afficher/Masquer le mot de passe">👁️</button>
+        </div>
+
+        <button type="submit" class="submit-btn">Se connecter</button>
+      </form>
+
+      <p id="message" role="status" aria-live="polite"></p>
+
+      <footer class="note">
+        <small>Pour l'exercice: les identifiants sont enregistrés 
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
